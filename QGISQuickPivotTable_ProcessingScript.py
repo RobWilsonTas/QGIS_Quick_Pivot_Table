@@ -169,10 +169,10 @@ class QuickPivotStats(QgsProcessingAlgorithm):
         return 'Quick Pivot Stats'
 
     def group(self):
-        return 'NB Custom Scripts'
+        return 'Custom Scripts'
 
     def groupId(self):
-        return 'nbcustomscripts'
+        return 'customscripts'
 
     def createInstance(self):
         return QuickPivotStats()
